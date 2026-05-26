@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #7C3AED;
+  --color-primary-dark: #6D28D9;
+  --color-primary-light: #A78BFA;
+  --color-primary-lighter: #EDE9FE;
+  --color-sidebar-bg: #1a1625;
+  --color-sidebar-hover: #2d2640;
+  --color-sidebar-active: #7C3AED;
+  --color-accent-orange: #F59E0B;
+  --color-accent-green: #10B981;
+  --color-accent-red: #EF4444;
+  --color-accent-blue: #3B82F6;
+  --color-badge-completed-bg: #D1FAE5;
+  --color-badge-completed-text: #065F46;
+  --color-badge-pending-bg: #FEF3C7;
+  --color-badge-pending-text: #92400E;
+  --color-badge-active-bg: #D1FAE5;
+  --color-badge-active-text: #065F46;
+  --color-badge-inactive-bg: #E5E7EB;
+  --color-badge-inactive-text: #4B5563;
+  --color-badge-approved-bg: #D1FAE5;
+  --color-badge-approved-text: #065F46;
+  --color-card-border: #E5E7EB;
+  --color-table-header: #F9FAFB;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #F3F4F6;
+  color: #1F2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
+
+/* Smooth transitions */
+* {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
